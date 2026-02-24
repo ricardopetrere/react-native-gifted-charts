@@ -1,3 +1,6 @@
+# 🎉 1.3.34
+
+## Adding key prop to BarChart.renderChart function
 
 # 🎉 1.3.33
 
